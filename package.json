@@ -1,0 +1,35 @@
+{
+  "name": "react",
+  "version": "1.0.0",
+  "description": "this is react by kshitij",
+  "keywords": [
+    "react",
+    "kshitij"
+  ],
+  "homepage": "https://github.com/Kshitij8299/React#readme",
+  "bugs": {
+    "url": "https://github.com/Kshitij8299/React/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Kshitij8299/React.git"
+  },
+  "license": "ISC",
+  "author": "kshitij",
+  "type": "commonjs",
+  "scripts": {
+    "start":"parcel index.html",
+    "build":"parcel build",
+    "test": "jest"
+  },
+  "devDependencies": {
+    "parcel": "^2.16.4"
+  },
+  "dependencies": {
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7"
+  },
+  "browserslist":[
+    "last 2 version"
+  ]
+}
