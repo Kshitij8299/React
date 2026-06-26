@@ -101,34 +101,37 @@ const Header =() =>{
     )
 }
 
-const ResturantCard = () =>{
+const ResturantCard = (props) =>{
     return(
         <div className="resturant-card">
             <img className="resturant-logo" src="https://img.magnific.com/free-vector/burger-mascot-logo-design_779267-1066.jpg?semt=ais_hybrid&w=740&q=80"/>
-            <h4>Meghna foods</h4>
-            <h5>BIRIYANI,NORTH INDIN,ASIAN</h5>
+            <h3>{props.resName}</h3>
+            <h5>{props.crisine}</h5>
             <h5>4.4 Start</h5>
             <h5>38min</h5>
         </div>
     )   
 }
 
+// const ResturantCard = ({resName,cuisine,rating,time}) =>{
+//     return(
+//         <div className="resturant-card">
+//             <img className="resturant-logo" src="https://img.magnific.com/free-vector/burger-mascot-logo-design_779267-1066.jpg?semt=ais_hybrid&w=740&q=80"/>
+//             <h3>{resName}</h3>
+//             <h5>{cuisine}</h5>
+//             <h5>{rating}</h5>
+//             <h5>{time}</h5>
+//         </div>
+//     )   
+// }
 const Body =() =>{
     return(
         <div className="body">
             <div className="search">Search</div>
             <div className="Resturant-container">
-                <ResturantCard/>
-                <ResturantCard/>
-                <ResturantCard/>
-                <ResturantCard/>
-                <ResturantCard/>
-                <ResturantCard/>
-                <ResturantCard/>
-                <ResturantCard/>
-                <ResturantCard/>
-                <ResturantCard/>
-                <ResturantCard/>
+                <ResturantCard resName="swiggy" cuisine="burger ,momoes,maggiee" rating="3.5" time="38"/>
+                 <ResturantCard resName="kfc" cuisine="chicken ,kabab,chiken tika" rating="4" time="40min"/>
+               
             </div>
         </div>
 
