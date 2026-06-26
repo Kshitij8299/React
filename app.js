@@ -101,18 +101,50 @@ const Header =() =>{
     )
 }
 
+const ResturantCard = () =>{
+    return(
+        <div className="resturant-card">
+            <img className="resturant-logo" src="https://img.magnific.com/free-vector/burger-mascot-logo-design_779267-1066.jpg?semt=ais_hybrid&w=740&q=80"/>
+            <h4>Meghna foods</h4>
+            <h5>BIRIYANI,NORTH INDIN,ASIAN</h5>
+            <h5>4.4 Start</h5>
+            <h5>38min</h5>
+        </div>
+    )   
+}
+
+const Body =() =>{
+    return(
+        <div className="body">
+            <div className="search">Search</div>
+            <div className="Resturant-container">
+                <ResturantCard/>
+                <ResturantCard/>
+                <ResturantCard/>
+                <ResturantCard/>
+                <ResturantCard/>
+                <ResturantCard/>
+                <ResturantCard/>
+                <ResturantCard/>
+                <ResturantCard/>
+                <ResturantCard/>
+                <ResturantCard/>
+            </div>
+        </div>
+
+    )
+}
+
 const AppLayout =() =>{
     return(
-        <div class="app">
+        <div className="app">
             <Header/>
-
+            <Body/>
         </div>
     )
 }
 
-
-
 const root = ReactDOM.createRoot(document.getElementById("root"))
 
-root.render(<HeadingComponent/>);
+root.render(<AppLayout/>);
 
