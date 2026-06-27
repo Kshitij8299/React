@@ -1,6 +1,8 @@
 import React from "react";
 import ReactDOM from "react-dom/client"
-
+import Header from "./components/Header";
+import Body from "./components/Body";
+import ResturantCard from "./components/ResturantCard";
 
 // const heading= React.createElement("h1",{id:"header"},"hello world by react");
 
@@ -83,23 +85,6 @@ import ReactDOM from "react-dom/client"
 //     </div>
 // )
 
-const Header =() =>{
-    return(
-        <div className="header">
-            <div className="logo-container">
-                <img className="logo" src="https://www.designevo.com/res/templates/thumb_small/quick-takeaway-icon.webp" />
-            </div>
-            <div className="nav-items">
-                <ul>
-                    <li>Home</li>
-                    <li>Cart</li>
-                    <li>Contact Us</li>
-                    <li>About Us</li>
-                </ul>
-            </div>
-        </div>
-    )
-}
 
 // const ResturantCard = (props) =>{
 //     const {resData}=props;
@@ -114,51 +99,10 @@ const Header =() =>{
 //     )   
 // }
 
-const ResturantCard = (props) =>{
-    const {resData}=props;
-    const {name,crisine,time,rating}=resData?.data
-    return(
-        <div className="resturant-card">
-            <img className="resturant-logo" src="https://img.magnific.com/free-vector/burger-mascot-logo-design_779267-1066.jpg?semt=ais_hybrid&w=740&q=80"/>
-            <h3>{name}</h3>
-            <h5>{crisine}</h5>
-            <h5>{rating} Start</h5>
-            <h5>{time}min</h5>
-        </div>
-    )   
-}
 
 
-const resObject=[
-    {
-        type: "reaturant",
-        data:{
-            name:"kfc",
-            crisine:"bread,omlet,tika",
-            rating:"4",
-            time:"30"
-        }
-    },
-    { type: "reaturant",
-        data:{
-            name:"blinkit",
-            crisine:"breadomlet,omletroti,chickentika",
-            rating:"3.9",
-            time:"32"
-        }},{ type: "reaturant",
-        data:{
-            name:"zommato",
-            crisine:"alubhujiya,sabji,panir tika",
-            rating:"4",
-            time:"30"
-        }},{ type: "reaturant",
-        data:{
-            name:"anpurna",
-            crisine:"chai,samosa0,tika",
-            rating:"4.2",
-            time:"135"
-        }}
-]
+
+
 
 // const ResturantCard = ({resName,cuisine,rating,time}) =>{
 //     return(
@@ -171,20 +115,6 @@ const resObject=[
 //         </div>
 //     )   
 // }
-const Body =() =>{
-    return(
-        <div className="body">
-            <div className="search">Search</div>
-            <div className="Resturant-container">
-
-                {resObject.map((reaturant)=>
-                         (<ResturantCard resData={reaturant}/>
-                ))}
-            </div>
-        </div>
-
-    )
-}
 
 const AppLayout =() =>{
     return(
