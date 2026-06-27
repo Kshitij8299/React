@@ -102,16 +102,48 @@ const Header =() =>{
 }
 
 const ResturantCard = (props) =>{
+    const {resData}=props;
     return(
         <div className="resturant-card">
             <img className="resturant-logo" src="https://img.magnific.com/free-vector/burger-mascot-logo-design_779267-1066.jpg?semt=ais_hybrid&w=740&q=80"/>
-            <h3>{props.resName}</h3>
-            <h5>{props.crisine}</h5>
-            <h5>4.4 Start</h5>
-            <h5>38min</h5>
+            <h3>{resData.data.name}</h3>
+            <h5>{resData.data.crisine}</h5>
+            <h5>{resData.data.rating} Start</h5>
+            <h5>{resData.data.time}min</h5>
         </div>
     )   
 }
+
+const resObject=[
+    {
+        type: "reaturant",
+        data:{
+            name:"kfc",
+            crisine:"bread,omlet,tika",
+            rating:"4",
+            time:"30"
+        }
+    },
+    { type: "reaturant",
+        data:{
+            name:"blinkit",
+            crisine:"breadomlet,omletroti,chickentika",
+            rating:"3.9",
+            time:"32"
+        }},{ type: "reaturant",
+        data:{
+            name:"zommato",
+            crisine:"alubhujiya,sabji,panir tika",
+            rating:"4",
+            time:"30"
+        }},{ type: "reaturant",
+        data:{
+            name:"anpurna",
+            crisine:"chai,samosa0,tika",
+            rating:"4.2",
+            time:"35"
+        }}
+]
 
 // const ResturantCard = ({resName,cuisine,rating,time}) =>{
 //     return(
@@ -129,9 +161,11 @@ const Body =() =>{
         <div className="body">
             <div className="search">Search</div>
             <div className="Resturant-container">
-                <ResturantCard resName="swiggy" cuisine="burger ,momoes,maggiee" rating="3.5" time="38"/>
-                 <ResturantCard resName="kfc" cuisine="chicken ,kabab,chiken tika" rating="4" time="40min"/>
-               
+                <ResturantCard resData={resObject[0]}/>
+                <ResturantCard resData={resObject[1]}/>
+                <ResturantCard resData={resObject[2]}/>
+                <ResturantCard resData={resObject[3]}/>
+                 
             </div>
         </div>
 
