@@ -101,18 +101,33 @@ const Header =() =>{
     )
 }
 
+// const ResturantCard = (props) =>{
+//     const {resData}=props;
+//     return(
+//         <div className="resturant-card">
+//             <img className="resturant-logo" src="https://img.magnific.com/free-vector/burger-mascot-logo-design_779267-1066.jpg?semt=ais_hybrid&w=740&q=80"/>
+//             <h3>{resData.data.name}</h3>
+//             <h5>{resData.data.crisine}</h5>
+//             <h5>{resData.data.rating} Start</h5>
+//             <h5>{resData.data.time}min</h5>
+//         </div>
+//     )   
+// }
+
 const ResturantCard = (props) =>{
     const {resData}=props;
+    const {name,crisine,time,rating}=resData?.data
     return(
         <div className="resturant-card">
             <img className="resturant-logo" src="https://img.magnific.com/free-vector/burger-mascot-logo-design_779267-1066.jpg?semt=ais_hybrid&w=740&q=80"/>
-            <h3>{resData.data.name}</h3>
-            <h5>{resData.data.crisine}</h5>
-            <h5>{resData.data.rating} Start</h5>
-            <h5>{resData.data.time}min</h5>
+            <h3>{name}</h3>
+            <h5>{crisine}</h5>
+            <h5>{rating} Start</h5>
+            <h5>{time}min</h5>
         </div>
     )   
 }
+
 
 const resObject=[
     {
@@ -141,7 +156,7 @@ const resObject=[
             name:"anpurna",
             crisine:"chai,samosa0,tika",
             rating:"4.2",
-            time:"35"
+            time:"135"
         }}
 ]
 
@@ -161,11 +176,10 @@ const Body =() =>{
         <div className="body">
             <div className="search">Search</div>
             <div className="Resturant-container">
-                <ResturantCard resData={resObject[0]}/>
-                <ResturantCard resData={resObject[1]}/>
-                <ResturantCard resData={resObject[2]}/>
-                <ResturantCard resData={resObject[3]}/>
-                 
+
+                {resObject.map((reaturant)=>
+                         (<ResturantCard resData={reaturant}/>
+                ))}
             </div>
         </div>
 
