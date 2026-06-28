@@ -43,3 +43,9 @@ import component from "path"
 
 export const component
 import {componenr} from "path"
+
+# React Hooks
+-Nomal js functio and developed by facebook developer..write in react nodemodule react
+*nomal js utility function
+*  -usestate()----superpoerful state variable in react
+*  -useeffect()

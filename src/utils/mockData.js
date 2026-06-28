@@ -1,4 +1,4 @@
-export const resObject=[
+export let resObject=[
     {
         type: "reaturant",
         data:{
