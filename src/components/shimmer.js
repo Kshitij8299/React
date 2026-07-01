@@ -1,4 +1,4 @@
-const shimmer = () =>{
+const Shimmer = () =>{
     return(
         <div className="shimmer-container">
             <div className="shimmer-card"></div>
@@ -20,3 +20,4 @@ const shimmer = () =>{
         </div>
     )
 }
+export default Shimmer;

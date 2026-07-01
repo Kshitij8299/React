@@ -18,8 +18,8 @@
   "author": "kshitij",
   "type": "commonjs",
   "scripts": {
-    "start":"parcel index.html",
-    "build":"parcel build",
+    "start": "parcel index.html",
+    "build": "parcel build",
     "test": "jest"
   },
   "devDependencies": {
@@ -27,9 +27,10 @@
   },
   "dependencies": {
     "react": "^19.2.7",
-    "react-dom": "^19.2.7"
+    "react-dom": "^19.2.7",
+    "react-router-dom": "^6.30.1"
   },
-  "browserslist":[
+  "browserslist": [
     "last 2 version"
   ]
 }

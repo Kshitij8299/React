@@ -49,3 +49,7 @@ import {componenr} from "path"
 *nomal js utility function
 *  -usestate()----superpoerful state variable in react
 *  -useeffect()
+
+
+//if no depeanecy array ,useeffecr is called every render
+//if dependency aray is empty []array = useeffect is called on initial render (just once)
